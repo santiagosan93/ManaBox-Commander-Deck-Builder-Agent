@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MTG Agent
 
 An AI-powered Magic: The Gathering Commander deckbuilder that searches your ManaBox collection using Claude.
@@ -45,7 +44,3 @@ ruby agent.rb "Suggest a budget Golgari (black/green) commander deck from my col
 - `mana_box_parser.rb` — Parses your ManaBox CSV export into a card list
 - `tools` — Tools for inventory lookup and Scryfall card data
 - `manabox_export.csv` — Your ManaBox collection export (you provide this)
-=======
-# ManaBox-Commander-Deck-Builder-Agent
-Claude Agent that builds a commander deck from your ManaBox collection
->>>>>>> origin/main
