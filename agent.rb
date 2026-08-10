@@ -101,7 +101,7 @@ p final_markdown_content
 
 # 5. Export the Markdown file with today's date
 today_date = Date.today.strftime("%Y-%m-%d")
-filename = "#{today_date}_deck_suggestion.md"
+filename = "deck_suggestions/#{today_date}_deck_suggestion.md"
 
 File.open(filename, "w") do |file|
   file.write(final_markdown_content)

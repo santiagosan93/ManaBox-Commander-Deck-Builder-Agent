@@ -1,3 +1,4 @@
 .env
 manabox_export.csv
 scryfall_cache.csv
+deck_suggestions/*
